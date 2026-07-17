@@ -1,0 +1,429 @@
+.redes-dashboard-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.redes-dashboard-welcome {
+  background: linear-gradient(135deg, rgba(33, 42, 83, 0.98), rgba(58, 74, 128, 0.94));
+  color: #ffffff;
+  padding: 2rem 2.25rem;
+  border-radius: 14px;
+  box-shadow: 0 16px 36px rgba(19, 33, 70, 0.24);
+  margin-bottom: 1.75rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.redes-dashboard-welcome::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(255, 102, 0, 0.25) 0%, transparent 70%);
+  border-radius: 50%;
+  opacity: 0.6;
+}
+
+.redes-dashboard-welcome h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.redes-dashboard-welcome p {
+  margin: 0;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.redes-dashboard-welcome__content {
+  flex: 1;
+  min-width: 250px;
+}
+
+.redes-dashboard-welcome__actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.redes-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.redes-stat-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.redes-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
+}
+
+.redes-stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--stat-accent, linear-gradient(180deg, #FF6600, #FF8533));
+}
+
+.redes-stat-card--clientes::before {
+  background: linear-gradient(180deg, #1f3c88, #243b74);
+}
+
+.redes-stat-card--proyectos::before {
+  background: linear-gradient(180deg, #0f766e, #0d9488);
+}
+
+.redes-stat-card--contenido::before {
+  background: linear-gradient(180deg, #b45309, #f97316);
+}
+
+.redes-stat-card--compliance::before {
+  background: linear-gradient(180deg, #b91c1c, #ef4444);
+}
+
+.redes-stat-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.redes-stat-card__icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: rgba(67, 97, 238, 0.1);
+  color: #4361ee;
+  font-size: 24px;
+}
+
+.redes-stat-card--clientes .redes-stat-card__icon {
+  background: rgba(31, 60, 136, 0.1);
+  color: #1f3c88;
+}
+
+.redes-stat-card--proyectos .redes-stat-card__icon {
+  background: rgba(15, 118, 110, 0.1);
+  color: #0f766e;
+}
+
+.redes-stat-card--contenido .redes-stat-card__icon {
+  background: rgba(180, 83, 9, 0.1);
+  color: #b45309;
+}
+
+.redes-stat-card--compliance .redes-stat-card__icon {
+  background: rgba(185, 28, 28, 0.1);
+  color: #b91c1c;
+}
+
+.redes-stat-card__label {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.redes-stat-card__value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.redes-stat-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #475569;
+}
+
+.redes-stat-card__trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.redes-stat-card__trend--up {
+  background: rgba(16, 185, 129, 0.15);
+  color: #065f46;
+}
+
+.redes-stat-card__trend--down {
+  background: rgba(239, 68, 68, 0.15);
+  color: #991b1b;
+}
+
+.redes-charts-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.redes-chart-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+}
+
+.redes-chart-card__header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.redes-chart-card__header h3 {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.redes-chart-card__header h3 .material-symbols-outlined {
+  font-size: 1.25rem;
+  color: #FF6600;
+}
+
+.redes-chart-card__body {
+  padding: 1.5rem;
+  min-height: 300px;
+  position: relative;
+}
+
+.redes-chart-card__body canvas {
+  max-height: 300px !important;
+}
+
+.redes-recent-activity {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+}
+
+.redes-recent-activity__header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.redes-recent-activity__header h3 {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.redes-recent-activity__header h3 .material-symbols-outlined {
+  font-size: 1.25rem;
+  color: #FF6600;
+}
+
+.redes-recent-activity__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.redes-activity-item {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #f1f5f9;
+  display: flex;
+  gap: 1rem;
+  transition: background 0.15s ease;
+}
+
+.redes-activity-item:hover {
+  background: #fafafa;
+}
+
+.redes-activity-item:last-child {
+  border-bottom: none;
+}
+
+.redes-activity-item__icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(67, 97, 238, 0.1);
+  color: #4361ee;
+  flex-shrink: 0;
+  font-size: 20px;
+}
+
+.redes-activity-item__icon--proyecto {
+  background: rgba(15, 118, 110, 0.1);
+  color: #0f766e;
+}
+
+.redes-activity-item__icon--cliente {
+  background: rgba(31, 60, 136, 0.1);
+  color: #1f3c88;
+}
+
+.redes-activity-item__icon--compliance {
+  background: rgba(185, 28, 28, 0.1);
+  color: #b91c1c;
+}
+
+.redes-activity-item__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.redes-activity-item__title {
+  margin: 0 0 0.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.redes-activity-item__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.redes-activity-item__date {
+  font-size: 0.8125rem;
+  color: #64748b;
+}
+
+.redes-activity-item__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(67, 97, 238, 0.12);
+  color: #2f3e9e;
+}
+
+.btn {
+  border-radius: 10px;
+  padding: 0.75rem 1.1rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  font-size: 0.9375rem;
+}
+
+.btn-primary {
+  background: #FF6600;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #FF8533;
+  box-shadow: 0 6px 16px rgba(255, 102, 0, 0.25);
+}
+
+.btn-primary:active {
+  background: #CC5200;
+  transform: translateY(1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+.btn-outline:active {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(1px);
+}
+
+.btn .material-symbols-outlined {
+  font-size: 20px;
+  line-height: 1;
+}
+
+@media (max-width: 1024px) {
+  .redes-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .redes-charts-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .redes-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .redes-dashboard-welcome {
+    padding: 1.5rem;
+  }
+
+  .redes-dashboard-welcome h1 {
+    font-size: 1.5rem;
+  }
+
+  .redes-stat-card__value {
+    font-size: 2rem;
+  }
+}

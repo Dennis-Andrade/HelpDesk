@@ -1,0 +1,16 @@
+:root {
+  --color-primary: #FF6600;
+  --color-primary-light: #FF8533;
+  --color-primary-dark: #CC5200;
+  --color-secondary: #1A2040;
+  --color-secondary-light: #3A4A8C;
+  --color-secondary-dark: #0F1730;
+  --text-heading: var(--color-secondary);
+  --btn-primary-bg: var(--color-primary);
+  --btn-primary-hover: var(--color-primary-light);
+  --btn-primary-active: var(--color-primary-dark);
+  --btn-secondary-bg: var(--color-secondary);
+  --btn-secondary-hover: var(--color-secondary-light);
+  --btn-secondary-active: var(--color-secondary-dark);
+  --table-header-bg: var(--color-secondary);
+}

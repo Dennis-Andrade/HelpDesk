@@ -1,0 +1,195 @@
+.redes-llamadas-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.redes-llamadas-panel {
+  padding: 1.5rem;
+}
+
+.redes-llamadas-filter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.redes-llamadas-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.redes-llamadas-search input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #d0d5dd;
+  border-radius: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.redes-llamadas-search__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.redes-llamadas-search__btn {
+  padding-left: 19px;
+  padding-right: 19px;
+}
+
+.redes-llamadas-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.redes-llamadas-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.redes-llamada-row {
+  border: 1px solid #e4e7ec;
+  border-radius: 1rem;
+  padding: 1.2rem 1.4rem;
+  background: #ffffff;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr) minmax(0, 1.3fr) auto;
+  gap: 1rem;
+  align-items: start;
+}
+
+.redes-llamada-row__title {
+  margin: 0.25rem 0 0;
+  font-size: 1.1rem;
+  color: #101828;
+}
+
+.redes-llamada-row__meta {
+  margin: 0.15rem 0 0;
+  color: #667085;
+  font-size: 0.9rem;
+}
+
+.redes-llamada-row__date {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #98a2b3;
+}
+
+.redes-llamada-row__phones p,
+.redes-llamada-row__notes p {
+  margin: 0 0 0.35rem;
+  color: #344054;
+  font-size: 0.9rem;
+}
+
+.redes-llamada-row__phones span,
+.redes-llamada-row__notes span {
+  color: #667085;
+  font-weight: 600;
+}
+
+.redes-llamada-row__actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.redes-llamadas-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #98a2b3;
+}
+
+.redes-llamadas-empty span {
+  font-size: 2.25rem;
+  display: inline-flex;
+  margin-bottom: 0.5rem;
+}
+
+.redes-llamadas-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.redes-llamadas-form .form-grid {
+  gap: 1.25rem;
+}
+
+.llamada-tipo-select {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.llamada-tipo-select select {
+  flex: 1;
+}
+
+.llamada-tipo-add {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+.llamada-tipo-add input {
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #d0d5dd;
+  border-radius: 0.6rem;
+}
+
+.llamada-tipo-add__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.llamada-tipo-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.llamada-tipo-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #e4e7ec;
+  border-radius: 999px;
+  padding: 0.3rem 0.6rem;
+  background: #f8fafc;
+  color: #344054;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 960px) {
+  .redes-llamadas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .redes-llamadas-search {
+    grid-template-columns: 1fr;
+  }
+
+  .redes-llamadas-search__actions {
+    justify-content: flex-start;
+  }
+
+  .redes-llamada-row {
+    grid-template-columns: 1fr;
+  }
+
+  .redes-llamada-row__actions {
+    justify-content: flex-start;
+  }
+}

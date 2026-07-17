@@ -1,0 +1,282 @@
+.providencias-dashboard {
+    padding: 1.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.providencias-dashboard__header {
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px;
+    background: linear-gradient(135deg, rgba(33, 42, 83, 0.95), rgba(58, 74, 128, 0.92));
+    color: #ffffff;
+    border-radius: 12px;
+    border: 0;
+    box-shadow: 0 14px 30px rgba(19, 33, 70, 0.22);
+}
+.providencias-dashboard__title h1 {
+    margin: 0;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+.providencias-dashboard__subtitle {
+    margin: 6px 0 0;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.78);
+}
+.providencias-dashboard__alert {
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+    background-color: #FFF3CD;
+    border: 1px solid #FFE69C;
+    border-radius: 8px;
+    color: #856404;
+    font-size: 0.95rem;
+}
+.providencias-dashboard__stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+.providencias-dashboard__stat {
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.providencias-dashboard__stat:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.providencias-dashboard__stat::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 6px;
+    background: linear-gradient(180deg, #1A2040, #FF6600);
+}
+.providencias-dashboard__stat--tickets::before {
+    background: linear-gradient(180deg, #1A2040, #3B4A8C);
+}
+.providencias-dashboard__stat--digitadores::before {
+    background: linear-gradient(180deg, #FF6600, #FF9500);
+}
+.providencias-dashboard__stat--abiertos::before {
+    background: linear-gradient(180deg, #FF6600, #FF9500);
+}
+.providencias-dashboard__stat--cerrados::before {
+    background: linear-gradient(180deg, #1A2040, #3B4A8C);
+}
+.providencias-dashboard__icon {
+    font-size: 3rem;
+    color: #1A2040;
+    opacity: 0.15;
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.providencias-dashboard__stat h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #495057;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.providencias-dashboard__stat-value {
+    margin: 0.5rem 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1A2040;
+    line-height: 1;
+}
+.providencias-dashboard__stat-hint {
+    font-size: 0.85rem;
+    color: #6C757D;
+    font-weight: 500;
+}
+.providencias-dashboard__charts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+.providencias-dashboard__chart {
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.providencias-dashboard__chart-header {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #F1F3F5;
+}
+.providencias-dashboard__chart-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1A2040;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.providencias-dashboard__chart-header .material-symbols-outlined {
+    font-size: 1.5rem;
+    color: #FF6600;
+}
+.providencias-dashboard__canvas {
+    position: relative;
+    height: 320px;
+    width: 100%;
+}
+@media (max-width: 768px) {
+    .providencias-dashboard {
+        padding: 1rem;
+    }
+    .providencias-dashboard__header {
+        padding: 1.5rem;
+    }
+    .providencias-dashboard__title h1 {
+        font-size: 1.5rem;
+    }
+    .providencias-dashboard__stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .providencias-dashboard__charts {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .providencias-dashboard__stat-value {
+        font-size: 2rem;
+    }
+    .providencias-dashboard__canvas {
+        height: 250px;
+    }
+}
+@media (max-width: 480px) {
+    .providencias-dashboard__title h1 {
+        font-size: 1.25rem;
+    }
+    .providencias-dashboard__subtitle {
+        font-size: 0.9rem;
+    }
+    .providencias-dashboard__stat {
+        padding: 1rem;
+    }
+    .providencias-dashboard__icon {
+        font-size: 2rem;
+    }
+}
+.providencias-dashboard .btn-primary,
+.providencias-dashboard .btn-crear,
+.providencias-dashboard .btn-guardar {
+    background: #FF6600;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+.providencias-dashboard .btn-primary:hover,
+.providencias-dashboard .btn-crear:hover,
+.providencias-dashboard .btn-guardar:hover {
+    background: #E65C00;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+}
+.providencias-dashboard__header .btn-primary {
+    background: white;
+    color: #1A2040;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.providencias-dashboard__header .btn-primary:hover {
+    background: #F8F9FA;
+    color: #1A2040;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.providencias-dashboard .btn-buscar,
+.providencias-dashboard .btn-filtrar {
+    background: #1A2040;
+    color: white;
+    border: none;
+    padding: 0.65rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.providencias-dashboard .btn-buscar:hover,
+.providencias-dashboard .btn-filtrar:hover {
+    background: #2A3A60;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(26, 32, 64, 0.3);
+}
+.providencias-dashboard .btn-secondary,
+.providencias-dashboard .btn-cancelar {
+    background: transparent;
+    color: #1A2040;
+    border: 2px solid #1A2040;
+    padding: 0.65rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.providencias-dashboard .btn-secondary:hover,
+.providencias-dashboard .btn-cancelar:hover {
+    background: #1A2040;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(26, 32, 64, 0.2);
+}
+.providencias-dashboard .btn-outline-orange {
+    background: transparent;
+    color: #FF6600;
+    border: 2px solid #FF6600;
+    padding: 0.65rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.providencias-dashboard .btn-outline-orange:hover {
+    background: #FF6600;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+}
+.providencias-dashboard .btn-limpiar,
+.providencias-dashboard .btn-reset {
+    background: #6C757D;
+    color: white;
+    border: none;
+    padding: 0.65rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.providencias-dashboard .btn-limpiar:hover,
+.providencias-dashboard .btn-reset:hover {
+    background: #5A6268;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}

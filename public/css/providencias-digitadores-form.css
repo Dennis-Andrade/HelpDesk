@@ -1,0 +1,282 @@
+.ent-toast--success {
+    background: #28A745 !important;
+    border-left: 4px solid #155724;
+}
+.ent-toast--error {
+    background: #DC3545 !important;
+    border-left: 4px solid #C62828;
+}
+.ent-toast--warning {
+    background: #FF6600 !important;
+    border-left: 4px solid #CC5200;
+}
+.ent-toast--info {
+    background: #1A2040 !important;
+    border-left: 4px solid #0F1730;
+}
+@keyframes slideInRight {
+    from {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+#ent-toast {
+    animation: slideInRight 0.4s ease-out;
+}
+.digitadores-create-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1.5rem 0.375rem;
+}
+.digitadores-create-header {
+    margin-bottom: 1.5rem;
+    padding: 1.5rem 2rem;
+    background: #1A2040;
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.digitadores-create-header h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: white;
+}
+.digitadores-create-header .subtitle {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.9;
+    color: rgba(255, 255, 255, 0.9);
+}
+.digitadores-create-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.digitadores-create-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+.form-row--2-cols {
+    grid-template-columns: repeat(2, 1fr);
+}
+@media (max-width: 768px) {
+    .form-row--2-cols {
+        grid-template-columns: 1fr;
+    }
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.form-group label {
+    font-weight: 600;
+    color: #1A2040;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+.form-group label.required::after {
+    content: " *";
+    color: #FF6600;
+    font-weight: bold;
+}
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group input[type="file"],
+.form-group textarea,
+.form-group select {
+    padding: 0.75rem 1rem;
+    border: 2px solid #E9ECEF;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #111827;
+    background-color: white;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    font-family: inherit;
+}
+.form-group input[type="text"]:focus,
+.form-group input[type="date"]:focus,
+.form-group input[type="file"]:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #FF6600;
+    box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.15);
+}
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+    font-family: inherit;
+    line-height: 1.5;
+}
+.form-group input[type="file"] {
+    padding: 0.5rem;
+    cursor: pointer;
+}
+.form-group input[type="file"]::file-selector-button {
+    background: #FF6600;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-right: 1rem;
+}
+.form-group input[type="file"]::file-selector-button:hover {
+    background: #E65C00;
+    transform: translateY(-1px);
+}
+.form-hint {
+    font-size: 0.85rem;
+    color: #6C757D;
+    margin-top: 0.25rem;
+    display: block;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(26, 32, 64, 0.5);
+}
+.form-group input:invalid:not(:focus):not(:placeholder-shown),
+.form-group textarea:invalid:not(:focus):not(:placeholder-shown) {
+    border-color: #DC3545;
+}
+.form-group input:valid:not(:placeholder-shown):not([type="date"]):not([type="file"]),
+.form-group textarea:valid:not(:placeholder-shown) {
+    border-color: #28A745;
+}
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid #F1F3F5;
+}
+.form-actions .btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    border: none;
+}
+.form-actions .btn .material-symbols-outlined {
+    font-size: 1.25rem;
+}
+.form-actions .btn-primary {
+    background: #FF6600;
+    color: white;
+}
+.form-actions .btn-primary:hover {
+    background: #E65C00;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+}
+.form-actions .btn-primary:active {
+    background: #CC5200;
+    transform: translateY(0);
+}
+.form-actions .btn-secondary {
+    background: transparent;
+    color: #1A2040;
+    border: 2px solid #1A2040;
+}
+.form-actions .btn-secondary:hover {
+    background: #1A2040;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(26, 32, 64, 0.2);
+}
+.form-actions .btn-secondary:active {
+    background: #0F1730;
+    transform: translateY(0);
+}
+@media (max-width: 768px) {
+    .digitadores-create-container {
+        padding: 1rem 0.25rem;
+    }
+    .digitadores-create-header {
+        padding: 1.25rem 1.5rem;
+    }
+    .digitadores-create-header h1 {
+        font-size: 1.5rem;
+    }
+    .digitadores-create-form {
+        padding: 1.5rem;
+    }
+    .form-actions {
+        flex-direction: column;
+    }
+    .form-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+@media (max-width: 480px) {
+    .digitadores-create-header h1 {
+        font-size: 1.25rem;
+    }
+    .digitadores-create-header .subtitle {
+        font-size: 0.85rem;
+    }
+    .digitadores-create-form {
+        padding: 1rem;
+    }
+    .form-group label {
+        font-size: 0.9rem;
+    }
+    .form-group input,
+    .form-group textarea {
+        font-size: 0.9rem;
+    }
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.digitadores-create-form {
+    animation: fadeIn 0.3s ease-out;
+}
+.form-group input:hover:not(:focus),
+.form-group textarea:hover:not(:focus),
+.form-group select:hover:not(:focus) {
+    border-color: rgba(255, 102, 0, 0.5);
+}
+.form-group input:disabled,
+.form-group textarea:disabled,
+.form-group select:disabled {
+    background-color: #F8F9FA;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+.form-actions .btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+}

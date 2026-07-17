@@ -1,0 +1,37 @@
+# Runtime and local storage
+storage/*
+!storage/.gitkeep
+
+# Database dumps and local exports
+*.sql
+dump*.txt
+
+# Office/PDF thesis and planning artifacts
+*.docx
+*.pdf
+*.txt
+GUIA_INDICES_Y_EVIDENCIAS_TESIS.md
+Modelo_Estructura_Proyecto_Titulacion.md
+Project_Charter_HelpDesk_Empresa_Familiar_adaptado.md
+T_Final_reescritura_empresa.md
+T_definitiva2_mejora_contenido*.md
+*.backup_*
+*:Zone.Identifier
+planificacion/
+diseñodelproyecto/
+
+# Local/generated auxiliary files
+.env
+.DS_Store
+*.log
+*.bak
+*.bak2
+*.old
+*.backup
+*_OLD.php
+
+# Tooling metadata
+.claude/
+.codex/
+.codex
+.agents/
